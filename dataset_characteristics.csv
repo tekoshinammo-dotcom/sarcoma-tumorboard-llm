@@ -1,0 +1,52 @@
+case_id,age,sex,age_category,histology,location,grade,treatment_setting
+case_01,74,Female,>=70,Synovial sarcoma,Foot / ankle,G2 / intermediate,Primary (default)
+case_02,60,Female,50-69,Atypical lipomatous tumor / WD liposarcoma,Thigh / knee,G3 / high-grade,Metastatic
+case_03,32,Female,30-49,Undifferentiated round cell sarcoma,Shoulder / axilla,G3 / high-grade,Metastatic
+case_04,44,Female,30-49,Dermatofibrosarcoma protuberans,Shoulder / axilla,G1 / low-grade,Metastatic
+case_05,77,Female,>=70,Desmoid fibromatosis,Chest wall / thoracic,Not specified,Metastatic
+case_06,57,Male,50-69,Dedifferentiated liposarcoma,Forearm / elbow,G3 / high-grade,Metastatic
+case_07,63,Female,50-69,Sarcoma (NOS),Forearm / elbow,G3 / high-grade,Metastatic
+case_08,62,Male,50-69,Atypical lipomatous tumor / WD liposarcoma,Thigh / knee,G1 / low-grade,Metastatic
+case_09,65,Female,50-69,Undifferentiated pleomorphic sarcoma,Thigh / knee,G3 / high-grade,Metastatic
+case_10,80,Male,>=70,Myxofibrosarcoma,Lower leg,G3 / high-grade,Metastatic
+case_11,53,Male,50-69,Myxoid liposarcoma,Lower leg,G1 / low-grade,Metastatic
+case_12,90,Male,>=70,Dedifferentiated liposarcoma,Back / spine,G3 / high-grade,Metastatic
+case_13,82,Female,>=70,Sarcoma (NOS),Back / spine,G3 / high-grade,Metastatic
+case_14,84,Female,>=70,Myxofibrosarcoma,Forearm / elbow,G1 / low-grade,Metastatic
+case_15,87,Male,>=70,Atypical lipomatous tumor / WD liposarcoma,Thigh / knee,G1 / low-grade,Metastatic
+case_16,86,Male,>=70,Leiomyosarcoma,Abdomen / abdominal wall,G3 / high-grade,Metastatic
+case_17,90,Female,>=70,Synovial sarcoma,Hand / wrist,G3 / high-grade,Metastatic
+case_18,61,Male,50-69,Atypical lipomatous tumor / WD liposarcoma,Thigh / knee,G1 / low-grade,Metastatic
+case_19,,,Unknown,Synovial sarcoma,Thigh / knee,G2 / intermediate,Metastatic
+case_20,,,Unknown,Rhabdomyosarcoma,Thigh / knee,G3 / high-grade,Metastatic
+case_21,,,Unknown,Leiomyosarcoma,Thigh / knee,G3 / high-grade,Metastatic
+case_22,91,Male,>=70,Leiomyosarcoma,Foot / ankle,G1 / low-grade,Metastatic
+case_23,87,Female,>=70,Rhabdomyosarcoma,Lower leg,G3 / high-grade,Metastatic
+case_24,77,Male,>=70,Atypical lipomatous tumor / WD liposarcoma,Thigh / knee,G3 / high-grade,Metastatic
+case_25,59,Female,50-69,Liposarcoma (NOS),Chest wall / thoracic,G2 / intermediate,Metastatic
+case_26,63,Female,50-69,Leiomyosarcoma,Thigh / knee,G1 / low-grade,Metastatic
+case_27,59,Male,50-69,Atypical lipomatous tumor / WD liposarcoma,Thigh / knee,G1 / low-grade,Recurrent / residual
+case_28,53,Female,50-69,Dermatofibrosarcoma protuberans,Hip / gluteal,G2 / intermediate,Metastatic
+case_29,87,Male,>=70,Undifferentiated pleomorphic sarcoma,Thigh / knee,G3 / high-grade,Metastatic
+case_30,69,Female,50-69,Leiomyosarcoma,Foot / ankle,G3 / high-grade,Metastatic
+case_31,78,Male,>=70,Atypical lipomatous tumor / WD liposarcoma,Thigh / knee,G1 / low-grade,Metastatic
+case_32,53,Male,50-69,Dedifferentiated liposarcoma,Thigh / knee,G3 / high-grade,Metastatic
+case_33,88,Male,>=70,Rhabdomyosarcoma,Abdomen / abdominal wall,G3 / high-grade,Metastatic
+case_34,55,Male,50-69,Clear cell sarcoma,Shoulder / axilla,G3 / high-grade,Metastatic
+case_35,72,Male,>=70,Atypical lipomatous tumor / WD liposarcoma,Thigh / knee,G1 / low-grade,Metastatic
+case_36,91,Female,>=70,Leiomyosarcoma,Abdomen / abdominal wall,G3 / high-grade,Metastatic
+case_37,82,Female,>=70,Angiosarcoma,Chest wall / thoracic,G3 / high-grade,Metastatic
+case_38,57,Female,50-69,Dedifferentiated liposarcoma,Forearm / elbow,G3 / high-grade,Metastatic
+case_39,61,Male,50-69,Atypical lipomatous tumor / WD liposarcoma,Thigh / knee,Not specified,Metastatic
+case_40,93,Female,>=70,Liposarcoma (NOS),Thigh / knee,G3 / high-grade,Metastatic
+case_41,61,Female,50-69,Unclassified,Upper arm,Not specified,Metastatic
+case_42,68,Male,50-69,Myxofibrosarcoma,Thigh / knee,G2 / intermediate,Metastatic
+case_43,59,Male,50-69,Synovial sarcoma,Hand / wrist,G3 / high-grade,Metastatic
+case_44,89,Male,>=70,Atypical lipomatous tumor / WD liposarcoma,Thigh / knee,G1 / low-grade,Metastatic
+case_45,74,Male,>=70,Atypical lipomatous tumor / WD liposarcoma,Shoulder / axilla,G1 / low-grade,Metastatic
+case_46,81,Female,>=70,Undifferentiated pleomorphic sarcoma,Shoulder / axilla,G3 / high-grade,Metastatic
+case_47,78,Male,>=70,Pleomorphic sarcoma (other),Chest wall / thoracic,G3 / high-grade,Metastatic
+case_48,74,Male,>=70,Synovial sarcoma,Shoulder / axilla,Not specified,Metastatic
+case_49,72,Male,>=70,Myxofibrosarcoma,Shoulder / axilla,G3 / high-grade,Metastatic
+case_50,28,Female,<30,Synovial sarcoma,Thigh / knee,Not specified,Metastatic
+case_51,82,Female,>=70,Dermatofibrosarcoma protuberans,Lower leg,G1 / low-grade,Metastatic

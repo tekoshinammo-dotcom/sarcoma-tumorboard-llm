@@ -1,0 +1,34 @@
+SUPPLEMENTARY MATERIAL MANIFEST
+======================================================================
+
+Manuscript: Schema-enforced LLM framework for sarcoma tumor board
+            simulation: a methodology development and reproducibility
+            pilot study
+
+FILES IN THIS BUNDLE:
+
+  S1_system_prompt_v4.txt                 - Final system prompt text
+                                            (schema v4) used for all 154
+                                            LLM runs
+  S2_schema_v4.py                         - Pydantic schema source code
+                                            (21 decision codes, 6 clinical
+                                            domains)
+  S3_aggregation.py                       - Reproducibility analysis
+                                            script (strict-equality
+                                            comparison across 3 runs)
+  S4_per_case_reproducibility.csv         - Detailed per-case
+                                            reproducibility results
+                                            (51 cases x 21 codes)
+  S4_per_case_reproducibility_README.txt  - Column documentation for S4
+
+REPRODUCIBILITY:
+
+The exact system prompt is provided in S1 with its SHA-256 hash, which
+matches the hash logged with every individual LLM run. Inference
+parameters (Anthropic Claude Opus 4.5, temperature 0.0, max tokens 4000,
+tool-use API) are documented in S1 and in the main manuscript.
+
+Source case data remain at the institution due to data-protection
+requirements under the EU GDPR and institutional governance. The
+aggregated, anonymized reproducibility data are reported in the main
+manuscript and in S4.
