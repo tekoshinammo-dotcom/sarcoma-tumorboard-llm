@@ -24,6 +24,7 @@ The repository is released under the MIT License for code and Creative Commons A
 - LICENSE — MIT License
 - schema.py — Pydantic schema (21 decision codes, 6 clinical domains)
 - system_prompt_v4.txt — Full system prompt (final version, schema v4)
+- system_prompt_ablation.txt — Reduced system prompt used for the ablation condition
 - run_case_v2.py — Per-case LLM runner (tool-use API)
 - aggregate_v2.py — Reproducibility analysis script
 - extract_demographics.py — Dataset characterization
@@ -33,9 +34,10 @@ The repository is released under the MIT License for code and Creative Commons A
 - make_tables.py — Manuscript tables
 - prepare_supplementary.py — Supplementary material bundling
 - build_manuscript.py — Manuscript assembly script
-- aggregated_results/ — Per-case reproducibility CSVs and reports
-- figures/ — All publication figures at 300 DPI
-- supplementary/ — Supplementary files S1 to S4 with MANIFEST
+- aggregated_results/ — Per-case reproducibility CSVs and reports for the main analysis (reproducibility_data_20260907_150836.csv) and the ablation condition (ablation_reproducibility_data.csv)
+- figures/ — All figures at 300 DPI
+- figures/manuscript_figures/ — Figures 1 to 8 named according to the manuscript numbering
+- supplementary/ — Supplementary files S1 to S8 with MANIFEST
 
 ---
 

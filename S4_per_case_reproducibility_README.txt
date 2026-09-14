@@ -4,9 +4,9 @@ Manuscript: Schema-enforced LLM framework for sarcoma tumor board
              simulation: a methodology development and reproducibility
              pilot study
 
-File generated: 2026-05-05 11:55:51
-Source file: reproducibility_data_20260503_112951.csv
-SHA-256 hash (first 12 chars): 71bf941db3ef
+File generated: 2026-09-07 15:08:48
+Source file: reproducibility_data_20260907_150836.csv
+SHA-256 hash (first 12 chars): ab332bd4b9a0
 
 COLUMNS:
   case_id            — anonymized case identifier (case_01 to case_51)

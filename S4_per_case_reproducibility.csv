@@ -1,7 +1,7 @@
 case_id,n_runs,stable_total,reproducibility_pct,imaging_recommended.MRI_stable,imaging_recommended.CT_stable,imaging_recommended.XR_stable,imaging_recommended.US_stable,imaging_recommended.PETCT_stable,staging_recommended.CT_CHEST_stable,staging_recommended.CT_ABD_PEL_stable,staging_recommended.OTHER_stable,surgery_decision_stable,margins_goal_stable,recon_decision_stable,functional_recon.NERVE_TRANSFER_stable,functional_recon.TENDON_RECON_stable,functional_recon.VASCULAR_RECON_stable,rt_decision_stable,rt_dose.GY_TOTAL_stable,rt_dose.FRACTIONS_stable,systemic_decision_stable,chemo_1l_stable,chemo_2l_stable,io_target_stable
 case_01,3,20/21,95.2,1,1,1,1,1,1,1,1,1,1,0,1,1,1,1,1,1,1,1,1,1
 case_02,3,21/21,100.0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
-case_03,3,19/21,90.5,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,0,0,1,1
+case_03,3,20/21,95.2,1,1,1,1,1,1,1,1,1,1,0,1,1,1,1,1,1,1,1,1,1
 case_04,3,21/21,100.0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
 case_05,3,21/21,100.0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
 case_06,3,18/21,85.7,1,1,1,1,1,1,1,1,1,1,0,1,1,1,1,0,0,1,1,1,1

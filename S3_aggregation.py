@@ -5,7 +5,7 @@ Manuscript: Schema-enforced LLM framework for sarcoma tumor board
              simulation: a methodology development and reproducibility
              pilot study
 
-File generated: 2026-05-05 11:55:51
+File generated: 2026-09-07 15:08:48
 SHA-256 hash (first 12 chars): 42f24ee80cb3
 
 This script computes the reproducibility metrics reported in the
@@ -18,7 +18,7 @@ main manuscript:
 
 Outputs:
   - Markdown report (with table formatting)
-  - CSV data export (per-case detail; included as S5)
+  - CSV data export (per-case detail; included as S4)
   - Console output for inspection
 
 Usage: python3 aggregate_v2.py [--markdown] [--csv]

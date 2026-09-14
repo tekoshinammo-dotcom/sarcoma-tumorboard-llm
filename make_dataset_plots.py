@@ -1,3 +1,4 @@
+import statistics
 """
 make_dataset_plots.py — Publication-quality figures of dataset characteristics.
 
@@ -193,9 +194,9 @@ ax.set_ylabel("Number of cases")
 ax.set_title(f"Age Distribution (n={len(ages)})", fontweight="bold")
 ax.grid(axis="y", alpha=0.3)
 ax.set_axisbelow(True)
-median_age = sorted(ages)[len(ages) // 2]
+median_age = statistics.median(ages)
 mean_age = sum(ages) / len(ages)
-ax.axvline(median_age, color="red", linestyle="--", linewidth=1, label=f"Median: {median_age}y")
+ax.axvline(median_age, color="red", linestyle="--", linewidth=1, label=f"Median: {median_age:g}y")
 ax.axvline(mean_age, color="darkblue", linestyle=":", linewidth=1, label=f"Mean: {mean_age:.1f}y")
 ax.legend(loc="upper left", fontsize=8.5)
 
@@ -294,8 +295,8 @@ ax4.set_ylabel("Cases (n)")
 ax4.set_title(f"Age Distribution (n={len(ages)})", fontweight="bold", fontsize=11.5)
 ax4.grid(axis="y", alpha=0.3)
 ax4.set_axisbelow(True)
-median_age = sorted(ages)[len(ages) // 2]
-ax4.axvline(median_age, color="red", linestyle="--", linewidth=1.2, label=f"Median: {median_age}y")
+median_age = statistics.median(ages)
+ax4.axvline(median_age, color="red", linestyle="--", linewidth=1.2, label=f"Median: {median_age:g}y")
 ax4.legend(loc="upper left", fontsize=9)
 
 fig.suptitle(f"Sarcoma Pilot Dataset — Demographic & Clinicopathological Overview (n={n_total})",

@@ -5,8 +5,8 @@ Creates 5 files in supplementary/ directory:
   S1_system_prompt.txt     — Full system prompt (schema v4) with metadata header
   S2_schema.py             — Pydantic schema source code
   S3_anonymization.py      — Anonymization script + audit log structure description
-  S4_aggregation.py        — Reproducibility analysis script
-  S5_per_case_reproducibility.csv — Detailed per-case results
+  S3_aggregation.py        — Reproducibility analysis script
+  S4_per_case_reproducibility.csv — Detailed per-case results
 
 Each file gets a descriptive header explaining its purpose for reviewers.
 """
@@ -140,7 +140,7 @@ else:
 
 # ─── S4: Aggregation Script ────────────────────────────────────
 src = Path("aggregate_v2.py")
-dest = SUPP_DIR / "S4_aggregation.py"
+dest = SUPP_DIR / "S3_aggregation.py"
 
 if src.exists():
     with open(src, "r", encoding="utf-8") as f:
@@ -162,7 +162,7 @@ if src.exists():
         f"  - Strict-equality comparison of decision-code values\n\n"
         f"Outputs:\n"
         f"  - Markdown report (with table formatting)\n"
-        f"  - CSV data export (per-case detail; included as S5)\n"
+        f"  - CSV data export (per-case detail; included as S4)\n"
         f"  - Console output for inspection\n\n"
         f"Usage: python3 aggregate_v2.py [--markdown] [--csv]"
     )
@@ -177,11 +177,11 @@ else:
 csv_files = sorted(Path(".").glob("reproducibility_data_*.csv"))
 if csv_files:
     src = csv_files[-1]
-    dest = SUPP_DIR / "S5_per_case_reproducibility.csv"
+    dest = SUPP_DIR / "S4_per_case_reproducibility.csv"
     shutil.copy(src, dest)
     
     # CSV doesn't take comment headers, so we add a separate readme
-    readme_dest = SUPP_DIR / "S5_per_case_reproducibility_README.txt"
+    readme_dest = SUPP_DIR / "S4_per_case_reproducibility_README.txt"
     src_hash = file_hash(src)
     with open(readme_dest, "w", encoding="utf-8") as f:
         f.write(
@@ -222,17 +222,16 @@ with open(manifest_dest, "w", encoding="utf-8") as f:
         f"FILES IN THIS BUNDLE:\n\n"
         f"  S1_system_prompt_v4.txt       — Final system prompt text\n"
         f"  S2_schema_v4.py               — Pydantic schema source code\n"
-        f"  S3_anonymization.py           — De-identification script\n"
-        f"  S4_aggregation.py             — Reproducibility analysis script\n"
-        f"  S5_per_case_reproducibility.csv — Detailed per-case results\n"
-        f"  S5_per_case_reproducibility_README.txt — Column documentation\n\n"
+        f"  S3_aggregation.py             — Reproducibility analysis script\n"
+        f"  S4_per_case_reproducibility.csv — Detailed per-case results\n"
+        f"  S4_per_case_reproducibility_README.txt — Column documentation\n\n"
         f"REPRODUCIBILITY:\n\n"
         f"All files include SHA-256 hashes of source. The exact LLM model\n"
         f"(claude-opus-4-5) and inference parameters (temperature 0.0, max\n"
         f"tokens 4000) are documented in S1 and in each per-run output file.\n\n"
         f"Source case data remain at the institution due to data protection\n"
         f"requirements; aggregated reproducibility data are reported in the\n"
-        f"manuscript and in S5.\n"
+        f"manuscript and in S4.\n"
     )
 print(f"✅ Manifest: {manifest_dest}")
 

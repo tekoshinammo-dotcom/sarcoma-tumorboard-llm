@@ -5,7 +5,7 @@ Manuscript: Schema-enforced LLM framework for sarcoma tumor board
              simulation: a methodology development and reproducibility
              pilot study
 
-File generated: 2026-05-05 11:55:51
+File generated: 2026-09-07 15:08:48
 SHA-256 hash (first 12 chars): 02613e3f3781
 Pydantic version: 2.13.3
 Python version: 3.13

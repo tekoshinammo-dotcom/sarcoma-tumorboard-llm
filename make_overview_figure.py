@@ -103,9 +103,9 @@ arrow(ax, 7.55, 7.95, 8.2, 7.95, color=C_PROCESS_DK, lw=2.4)
 box(ax, 8.3, 7.2, 2.6, 1.5,
     "3. Claude Opus 4.5\nTool-use API\n(temperature 0.0)",
     C_PROCESS, C_PROCESS_DK, fontsize=10, fontweight="bold")
-ax.text(9.6, 6.75, "schema validated at",
+ax.text(9.6, 6.75, "schema validated application-side",
         fontsize=8, ha="center", color=C_GRAY, style="italic")
-ax.text(9.6, 6.4, "inference layer (not prompt-level)",
+ax.text(9.6, 6.4, "(Pydantic, after response)",
         fontsize=8, ha="center", color=C_GRAY, style="italic")
 
 # Arrow 3 → 4
@@ -163,7 +163,7 @@ box(ax, 3.5, 0.4, 7.0, 1.4,
 
 # Result highlight box
 box(ax, 11.0, 0.4, 2.9, 1.4,
-    "Result\n93.9% reproducibility\n(51 cases × 3 runs = 154 calls)",
+    "Result\n94.0% reproducibility\n(51 cases, 154 runs)",
     "#FFFDF5", C_OUTPUT_DK, fontsize=10, fontweight="bold")
 
 
@@ -271,8 +271,8 @@ ax.text(10.5, 5.9, schema_text,
 benefits_list = [
     "Only allowed values (controlled vocabulary)",
     "No invented guidelines possible",
-    "Numeric fields validated automatically",
-    "Logic constraints enforced",
+    "Type constraints checked automatically",
+    "Conditional logic specified in the prompt",
 ]
 y_benefit = 2.9
 for i, b in enumerate(benefits_list):
@@ -284,7 +284,7 @@ for i, b in enumerate(benefits_list):
 
 # Summary banner
 ax.text(10.5, 0.85,
-        "93.9% REPRODUCIBLE + NO STRUCTURAL HALLUCINATIONS",
+        "94.0% REPRODUCIBLE · NO H1–H3 INSTANCES DETECTED",
         fontsize=10.5, ha="center", fontweight="bold",
         color=C_OUTPUT_DK,
         bbox=dict(boxstyle="round,pad=0.4", facecolor=C_OUTPUT,

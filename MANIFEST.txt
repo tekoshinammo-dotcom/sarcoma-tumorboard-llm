@@ -1,34 +1,96 @@
-SUPPLEMENTARY MATERIAL MANIFEST
+SUPPLEMENTARY MATERIAL — MANIFEST
 ======================================================================
 
-Manuscript: Schema-enforced LLM framework for sarcoma tumor board
-            simulation: a methodology development and reproducibility
-            pilot study
+Manuscript:  Schema-enforced large language model framework for sarcoma
+             tumor board simulation: a methodology development and
+             reproducibility pilot study
 
-FILES IN THIS BUNDLE:
+Repository:  https://github.com/tekoshinammo-dotcom/sarcoma-tumorboard-llm
 
-  S1_system_prompt_v4.txt                 - Final system prompt text
-                                            (schema v4) used for all 154
-                                            LLM runs
-  S2_schema_v4.py                         - Pydantic schema source code
-                                            (21 decision codes, 6 clinical
-                                            domains)
-  S3_aggregation.py                       - Reproducibility analysis
-                                            script (strict-equality
-                                            comparison across 3 runs)
-  S4_per_case_reproducibility.csv         - Detailed per-case
-                                            reproducibility results
-                                            (51 cases x 21 codes)
-  S4_per_case_reproducibility_README.txt  - Column documentation for S4
 
-REPRODUCIBILITY:
+FILES IN THIS BUNDLE
+----------------------------------------------------------------------
 
-The exact system prompt is provided in S1 with its SHA-256 hash, which
-matches the hash logged with every individual LLM run. Inference
-parameters (Anthropic Claude Opus 4.5, temperature 0.0, max tokens 4000,
-tool-use API) are documented in S1 and in the main manuscript.
+  S1_system_prompt_v4.txt
+      Full system prompt of the final framework (schema v4), used for
+      all 154 runs of the main analysis.
+      SHA-256 (first 12 characters): e2e0f652cbf2
 
-Source case data remain at the institution due to data-protection
-requirements under the EU GDPR and institutional governance. The
-aggregated, anonymized reproducibility data are reported in the main
-manuscript and in S4.
+  S2_schema_v4.py
+      Pydantic schema source code defining the 21 decision codes.
+      SHA-256 (first 12 characters): 02613e3f3781
+
+  S3_aggregation.py
+      Reproducibility analysis script. Reads the per-run JSON outputs,
+      compares all available runs of each case for strict equality of
+      returned values, and writes the per-case stability matrix.
+      SHA-256 (first 12 characters): 42f24ee80cb3
+
+  S4_per_case_reproducibility.csv
+      Per-case stability matrix of the main analysis: one row per case,
+      one column per decision code (1 = stable across all runs of that
+      case, 0 = unstable). Column documentation in the accompanying
+      README file.
+      SHA-256 (first 12 characters): 71bf941db3ef
+
+  S4_per_case_reproducibility_README.txt
+      Column documentation for S4.
+
+  S5_system_prompt_ablation.txt
+      Reduced system prompt used for the ablation condition. Identical
+      to S1 except that the two semantic clarifications (recommended
+      semantics for imaging and staging Booleans; definitive-plan
+      semantics for functional reconstruction Booleans) and the three
+      conditional-logic blocks (chemotherapy coupling, immunotherapy-
+      target constraints, radiotherapy-dose coupling) are omitted. All
+      schema enforcement, controlled vocabularies and general output
+      rules are retained.
+      SHA-256 (first 12 characters): b00ada296b90
+
+  S6_ablation_per_case_reproducibility.csv
+      Per-case stability matrix of the ablation condition (cases 11-25,
+      three runs each), in the same format as S4. Together with the
+      corresponding rows of S4 this file allows Table 8 and Figure 8 to
+      be reproduced.
+      SHA-256 (first 12 characters): 226ff9412d1d
+
+
+REPRODUCIBILITY
+----------------------------------------------------------------------
+
+Model and inference parameters were identical in both conditions:
+
+  Model                 claude-opus-4-5
+  Temperature           0.0
+  Maximum output        4000 tokens
+  Schema version        v4
+  API                   Anthropic Messages API, tool use with
+                        tool_choice set to the single defined tool
+
+Structural conformity was not enforced at the inference layer. The tool
+input returned by the model was validated application-side against the
+Pydantic schema; runs that failed validation were aborted without
+writing an output file. All 154 runs of the main analysis and all 45
+runs of the ablation condition returned a tool_use block and passed
+schema validation.
+
+Confidence intervals were obtained by a percentile cluster bootstrap
+with the case as the resampling unit (10,000 resamples, fixed seed);
+for the ablation the two conditions were resampled in pairs.
+
+Nine runs for cases 2-4 had originally been produced under an earlier
+schema version. Those runs were archived, excluded from all analyses,
+and the three cases were reprocessed under schema v4. All 154 runs of
+the main analysis carry the identical system-prompt hash e2e0f652cbf2.
+
+
+DATA NOT INCLUDED
+----------------------------------------------------------------------
+
+Source case texts and per-run model outputs are not included. They
+contain potentially identifying clinical information and are subject to
+data-protection requirements under the EU General Data Protection
+Regulation and institutional governance. De-identified data are
+available from the corresponding author on reasonable request, subject
+to a data-use agreement and institutional approval. All aggregated
+results reported in the manuscript are derived from S4 and S6.
